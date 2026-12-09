@@ -29,12 +29,12 @@ I'm a **Full Stack Developer** focused on **React**, building responsive, user-f
 
 <p align="center">
   <b>Frontend</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite&perline=6" alt="Frontend" />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,vite&perline=8" alt="Frontend" />
 </p>
 
 <p align="center">
   <b>Backend & Databases</b><br/><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mysql,azure&perline=6" alt="Backend and databases" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,supabase,postgres,mysql,azure&perline=6" alt="Backend and databases" />
 </p>
 
 <p align="center">
@@ -45,6 +45,20 @@ I'm a **Full Stack Developer** focused on **React**, building responsive, user-f
 ## 🚀 Featured Projects
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <a href="https://attimocr.vercel.app/">
+        <img src="assets/attimo.png" alt="Attimo screenshot" />
+      </a>
+      <h3>💬 Attimo</h3>
+      <p>Multi-tenant SaaS that answers a clinic's WhatsApp with an AI assistant: it checks real availability in Google Calendar, books the appointment when the patient accepts and hands the chat to a person when needed. Owners manage conversations, appointments, the assistant's instructions and subscription plans from a web dashboard.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL + RLS</code> <code>Claude API</code> <code>WhatsApp Cloud API</code> <code>Google Calendar API</code> <code>Tailwind</code></p>
+      <p>
+        <a href="https://attimocr.vercel.app/"><b>🔗 Live site</b></a> ·
+        <b>🔒 Private repo</b>
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://crypto-project-rosy-theta.vercel.app/">
